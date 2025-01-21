@@ -1,3 +1,3 @@
 # Welcome to the JavaGameStuff wiki!
 ## Contents
-* hhk
+* [Releases](https://github.com/CodePearly/JavaGameStuff/wiki/Releases#which-release-do-you-want)
